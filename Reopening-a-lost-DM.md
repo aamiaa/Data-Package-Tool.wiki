@@ -1,4 +1,3 @@
-# Reopening a lost DM
 Have you dmed someone in the past, only to find yourself unable to find that person or their dms again? Don't worry, no dms have been lost, and you can easily get them back!
 
 There are two ways you can locate the dm:
